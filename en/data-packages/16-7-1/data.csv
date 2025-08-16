@@ -1,0 +1,8 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,SEX,AGE,OCCUPATION,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,COMMENT_OBS,Value
+2017,A,0,UNESCWA Report - Women in the Judiciary in the Arab States https://www.unescwa.org/sites/default/files/pubs/pdf/women-judiciary-arab-states-english_0.pdf,SG_DMK_JDC,729,F,None,ISCO08_2612,RO,2025-03-24T00:00:00,2017,,0.28746
+2017,A,0,UNESCWA Report - Women in the Judiciary in the Arab States https://www.unescwa.org/sites/default/files/pubs/pdf/women-judiciary-arab-states-english_0.pdf,SG_DMK_JDC,729,M,None,ISCO08_2612,RO,2025-03-24T00:00:00,2017,,1.71254
+2024,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLSP_LC,729,_X,_X,None,NUMBER,2025-05-13T00:00:00,2025,"Bicameral: Lower chamber (National Assembly), Data valid as of 1 Jan of given year - No functioning parliament",0.0
+2024,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLSP_UC,729,_X,_X,None,NUMBER,2025-05-13T00:00:00,2025,"Bicameral: Upper chamber (Council of States), Data valid as of 1 Jan of given year",0.0
+2025,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLSP_UC,729,_X,_X,None,NUMBER,2025-05-13T00:00:00,2025,"Bicameral: Upper chamber (Council of States), Data valid as of 1 Jan of given year",0.0
+2022,A,0,LFS - Labor Market Panel Survey,SG_DMK_PSRVC,729,F,None,AGG_PSP,RO,2025-03-24T00:00:00,2022,84 - Public administration and defence; compulsory social security,0.17306
+2022,A,0,LFS - Labor Market Panel Survey,SG_DMK_PSRVC,729,M,None,AGG_PSP,RO,2025-03-24T00:00:00,2022,84 - Public administration and defence; compulsory social security,1.82694

@@ -1,0 +1,3 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,INCOME_WEALTH_QUANTILE,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2009,A,0,Based on data from NBHS. Estimated from unit-record consumption data. PPP is partially imputed.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,729,B50,PT,2025-08-11T00:00:00,2014,13.7
+2014,A,0,Based on data from NBHS. Estimated from unit-record consumption data. PPP is partially imputed.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,729,B50,PT,2025-08-11T00:00:00,2014,9.7

@@ -1,0 +1,13 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2015,A,0,Higher Council for Environment and Natural Resources,SG_HAZ_CMRBASEL,729,PT,2025-03-21T00:00:00,2020-2024,17.0
+2020,A,0,Higher Council for Environment and Natural Resources,SG_HAZ_CMRBASEL,729,PT,2025-03-21T00:00:00,2020-2024,20.0
+2025,A,0,Higher Council for Environment and Natural Resources,SG_HAZ_CMRBASEL,729,PT,2025-03-21T00:00:00,2020-2024,60.0
+2015,A,0,Higher Council for Environment and Natural Resources,SG_HAZ_CMRMNTRL,729,PT,2025-03-21T00:00:00,2020-2024,100.0
+2020,A,0,Higher Council for Environment and Natural Resources,SG_HAZ_CMRMNTRL,729,PT,2025-03-21T00:00:00,2020-2024,100.0
+2025,A,0,Higher Council for Environment and Natural Resources,SG_HAZ_CMRMNTRL,729,PT,2025-03-21T00:00:00,2020-2024,100.0
+2015,A,0,Ministry of Foreign Affairs / Ministry of Agriculture and Forests,SG_HAZ_CMRROTDAM,729,PT,2025-03-21T00:00:00,2020-2024,69.0
+2020,A,0,Ministry of Foreign Affairs / Ministry of Agriculture and Forests,SG_HAZ_CMRROTDAM,729,PT,2025-03-21T00:00:00,2020-2024,60.0
+2025,A,0,Ministry of Foreign Affairs / Ministry of Agriculture and Forests,SG_HAZ_CMRROTDAM,729,PT,2025-03-21T00:00:00,2020-2024,57.38
+2015,A,0,World Environment Situation Room,SG_HAZ_CMRSTHOLM,729,PT,2025-03-21T00:00:00,2020-2024,50.0
+2020,A,0,World Environment Situation Room,SG_HAZ_CMRSTHOLM,729,PT,2025-03-21T00:00:00,2020-2024,50.0
+2025,A,0,World Environment Situation Room,SG_HAZ_CMRSTHOLM,729,PT,2025-03-21T00:00:00,2020-2024,40.0

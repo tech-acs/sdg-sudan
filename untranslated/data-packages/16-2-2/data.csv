@@ -1,0 +1,21 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,SEX,AGE,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2018,A,0,Data in reference to one country but derived from different types of sources should not be compared between them.,GLOTIP Database,VC_HTF_DETV,729,None,None,NUMBER,2025-03-13T00:00:00,2020,421.0
+2020,A,0,Data in reference to one country but derived from different types of sources should not be compared between them.,GLOTIP Database,VC_HTF_DETV,729,None,None,NUMBER,2025-03-13T00:00:00,2020,568.0
+2018,A,0,Data in reference to one country but derived from different types of sources should not be compared between them.,GLOTIP Database,VC_HTF_DETV,729,None,Y_GE18,NUMBER,2025-03-13T00:00:00,2018,384.0
+2018,A,0,Data in reference to one country but derived from different types of sources should not be compared between them.,GLOTIP Database,VC_HTF_DETV,729,None,Y0T17,NUMBER,2025-03-13T00:00:00,2018,37.0
+2018,A,0,Data in reference to one country but derived from different types of sources should not be compared between them.,GLOTIP Database,VC_HTF_DETV,729,F,None,NUMBER,2025-03-13T00:00:00,2018,273.0
+2018,A,0,Data in reference to one country but derived from different types of sources should not be compared between them.,GLOTIP Database,VC_HTF_DETV,729,F,Y_GE18,NUMBER,2025-03-13T00:00:00,2018,256.0
+2018,A,0,Data in reference to one country but derived from different types of sources should not be compared between them.,GLOTIP Database,VC_HTF_DETV,729,F,Y0T17,NUMBER,2025-03-13T00:00:00,2018,17.0
+2018,A,0,Data in reference to one country but derived from different types of sources should not be compared between them.,GLOTIP Database,VC_HTF_DETV,729,M,None,NUMBER,2025-03-13T00:00:00,2018,148.0
+2018,A,0,Data in reference to one country but derived from different types of sources should not be compared between them.,GLOTIP Database,VC_HTF_DETV,729,M,Y_GE18,NUMBER,2025-03-13T00:00:00,2018,128.0
+2018,A,0,Data in reference to one country but derived from different types of sources should not be compared between them.,GLOTIP Database,VC_HTF_DETV,729,M,Y0T17,NUMBER,2025-03-13T00:00:00,2018,20.0
+2018,A,0,Data in reference to one country but derived from different types of sources should not be compared between them.,GLOTIP Database,VC_HTF_DETVR,729,None,None,PER_100000_POP,2025-03-13T00:00:00,2020,0.95
+2020,A,0,Data in reference to one country but derived from different types of sources should not be compared between them.,GLOTIP Database,VC_HTF_DETVR,729,None,None,PER_100000_POP,2025-03-13T00:00:00,2020,1.21
+2018,A,0,Data in reference to one country but derived from different types of sources should not be compared between them.,GLOTIP Database,VC_HTF_DETVR,729,None,Y_GE18,PER_100000_POP,2025-03-13T00:00:00,2018,1.7
+2018,A,0,Data in reference to one country but derived from different types of sources should not be compared between them.,GLOTIP Database,VC_HTF_DETVR,729,None,Y0T17,PER_100000_POP,2025-03-13T00:00:00,2018,0.17
+2018,A,0,Data in reference to one country but derived from different types of sources should not be compared between them.,GLOTIP Database,VC_HTF_DETVR,729,F,None,PER_100000_POP,2025-03-13T00:00:00,2018,1.23
+2018,A,0,Data in reference to one country but derived from different types of sources should not be compared between them.,GLOTIP Database,VC_HTF_DETVR,729,F,Y_GE18,PER_100000_POP,2025-03-13T00:00:00,2018,2.21
+2018,A,0,Data in reference to one country but derived from different types of sources should not be compared between them.,GLOTIP Database,VC_HTF_DETVR,729,F,Y0T17,PER_100000_POP,2025-03-13T00:00:00,2018,0.16
+2018,A,0,Data in reference to one country but derived from different types of sources should not be compared between them.,GLOTIP Database,VC_HTF_DETVR,729,M,None,PER_100000_POP,2025-03-13T00:00:00,2018,0.67
+2018,A,0,Data in reference to one country but derived from different types of sources should not be compared between them.,GLOTIP Database,VC_HTF_DETVR,729,M,Y_GE18,PER_100000_POP,2025-03-13T00:00:00,2018,1.16
+2018,A,0,Data in reference to one country but derived from different types of sources should not be compared between them.,GLOTIP Database,VC_HTF_DETVR,729,M,Y0T17,PER_100000_POP,2025-03-13T00:00:00,2018,0.18

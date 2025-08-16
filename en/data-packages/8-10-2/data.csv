@@ -1,0 +1,23 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,SEX,AGE,INCOME_WEALTH_QUANTILE,EDUCATION_LEV,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2011,A,0,"The World Bank (2021), Global Findex Database (https://www.worldbank.org/en/publication/globalfindex)",FB_BNK_ACCSS,729,None,Y_GE15,None,None,PT,2024-05-08T00:00:00,2014,6.8997979164124
+2014,A,0,"The World Bank (2021), Global Findex Database (https://www.worldbank.org/en/publication/globalfindex)",FB_BNK_ACCSS,729,None,Y_GE15,None,None,PT,2024-05-08T00:00:00,2014,15.2684330940247
+2011,A,0,"The World Bank (2021), Global Findex Database (https://www.worldbank.org/en/publication/globalfindex)",FB_BNK_ACCSS,729,None,Y_GE15,None,AGG_0_1,PT,2024-05-08T00:00:00,2014,3.5075578838587
+2014,A,0,"The World Bank (2021), Global Findex Database (https://www.worldbank.org/en/publication/globalfindex)",FB_BNK_ACCSS,729,None,Y_GE15,None,AGG_0_1,PT,2024-05-08T00:00:00,2014,7.0477358996868
+2011,A,0,"The World Bank (2021), Global Findex Database (https://www.worldbank.org/en/publication/globalfindex)",FB_BNK_ACCSS,729,None,Y_GE15,None,AGG_GE2,PT,2024-05-08T00:00:00,2014,16.0527974367142
+2014,A,0,"The World Bank (2021), Global Findex Database (https://www.worldbank.org/en/publication/globalfindex)",FB_BNK_ACCSS,729,None,Y_GE15,None,AGG_GE2,PT,2024-05-08T00:00:00,2014,28.3453941345215
+2011,A,0,"The World Bank (2021), Global Findex Database (https://www.worldbank.org/en/publication/globalfindex)",FB_BNK_ACCSS,729,None,Y_GE15,B40,None,PT,2024-05-08T00:00:00,2014,3.8754146546125
+2014,A,0,"The World Bank (2021), Global Findex Database (https://www.worldbank.org/en/publication/globalfindex)",FB_BNK_ACCSS,729,None,Y_GE15,B40,None,PT,2024-05-08T00:00:00,2014,7.5274333357811
+2011,A,0,"The World Bank (2021), Global Findex Database (https://www.worldbank.org/en/publication/globalfindex)",FB_BNK_ACCSS,729,None,Y_GE15,R60,None,PT,2024-05-08T00:00:00,2014,8.8026933372021
+2014,A,0,"The World Bank (2021), Global Findex Database (https://www.worldbank.org/en/publication/globalfindex)",FB_BNK_ACCSS,729,None,Y_GE15,R60,None,PT,2024-05-08T00:00:00,2014,20.4235076904297
+2011,A,0,"The World Bank (2021), Global Findex Database (https://www.worldbank.org/en/publication/globalfindex)",FB_BNK_ACCSS,729,None,Y_GE25,None,None,PT,2024-05-08T00:00:00,2014,7.8565016388893
+2014,A,0,"The World Bank (2021), Global Findex Database (https://www.worldbank.org/en/publication/globalfindex)",FB_BNK_ACCSS,729,None,Y_GE25,None,None,PT,2024-05-08T00:00:00,2014,17.0081824064255
+2011,A,0,"The World Bank (2021), Global Findex Database (https://www.worldbank.org/en/publication/globalfindex)",FB_BNK_ACCSS,729,None,Y15T24,None,None,PT,2024-05-08T00:00:00,2014,4.3183587491512
+2014,A,0,"The World Bank (2021), Global Findex Database (https://www.worldbank.org/en/publication/globalfindex)",FB_BNK_ACCSS,729,None,Y15T24,None,None,PT,2024-05-08T00:00:00,2014,10.1231694221497
+2011,A,0,"The World Bank (2021), Global Findex Database (https://www.worldbank.org/en/publication/globalfindex)",FB_BNK_ACCSS,729,F,Y_GE15,None,None,PT,2024-05-08T00:00:00,2014,4.3548546731472
+2014,A,0,"The World Bank (2021), Global Findex Database (https://www.worldbank.org/en/publication/globalfindex)",FB_BNK_ACCSS,729,F,Y_GE15,None,None,PT,2024-05-08T00:00:00,2014,9.9831610918045
+2011,A,0,"The World Bank (2021), Global Findex Database (https://www.worldbank.org/en/publication/globalfindex)",FB_BNK_ACCSS,729,M,Y_GE15,None,None,PT,2024-05-08T00:00:00,2014,9.4464033842087
+2014,A,0,"The World Bank (2021), Global Findex Database (https://www.worldbank.org/en/publication/globalfindex)",FB_BNK_ACCSS,729,M,Y_GE15,None,None,PT,2024-05-08T00:00:00,2014,20.2238261699677
+2011,A,0,"The World Bank (2021), Global Findex Database (https://www.worldbank.org/en/publication/globalfindex)",FB_BNK_ACCSS_ILF,729,None,Y_GE15,None,None,PT,2024-05-08T00:00:00,2014,10.33123
+2014,A,0,"The World Bank (2021), Global Findex Database (https://www.worldbank.org/en/publication/globalfindex)",FB_BNK_ACCSS_ILF,729,None,Y_GE15,None,None,PT,2024-05-08T00:00:00,2014,25.50523
+2011,A,0,"The World Bank (2021), Global Findex Database (https://www.worldbank.org/en/publication/globalfindex)",FB_BNK_ACCSS_OLF,729,None,Y_GE15,None,None,PT,2024-05-23T00:00:00,2014,2.71397
+2014,A,0,"The World Bank (2021), Global Findex Database (https://www.worldbank.org/en/publication/globalfindex)",FB_BNK_ACCSS_OLF,729,None,Y_GE15,None,None,PT,2024-05-23T00:00:00,2014,6.20061

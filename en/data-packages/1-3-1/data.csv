@@ -1,0 +1,33 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,SEX,AGE,INCOME_WEALTH_QUANTILE,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2019,A,0,ILO estimates based on national sources,SI_COV_BENFTS,729,None,None,None,PT,2025-03-15T00:00:00,2021,9.29
+2021,A,0,ILO estimates based on national sources,SI_COV_BENFTS,729,None,None,None,PT,2025-03-15T00:00:00,2021,10.37
+2019,A,0,ILO estimates based on national sources,SI_COV_CHLD,729,None,Y0T14,None,PT,2025-03-15T00:00:00,2019,8.11
+2017,A,0,ILO estimates based on national sources,SI_COV_DISAB,729,None,None,None,PT,2025-03-15T00:00:00,2019,0.1
+2019,A,0,ILO estimates based on national sources,SI_COV_DISAB,729,None,None,None,PT,2025-03-15T00:00:00,2019,0.73
+2019,A,0,ILO estimates based on national sources,SI_COV_MATNL,729,F,Y15T49,None,PT,2025-03-15T00:00:00,2021,4.2
+2021,A,0,ILO estimates based on national sources,SI_COV_MATNL,729,F,Y15T49,None,PT,2025-03-15T00:00:00,2021,3.23
+2010,A,0,ILO estimates based on national sources,SI_COV_PENSN,729,None,Y_GE65,None,PT,2025-03-15T00:00:00,2021,4.6
+2017,A,0,ILO estimates based on national sources,SI_COV_PENSN,729,None,Y_GE65,None,PT,2025-03-15T00:00:00,2021,11.0
+2019,A,0,ILO estimates based on national sources,SI_COV_PENSN,729,None,Y_GE65,None,PT,2025-03-15T00:00:00,2021,9.43
+2021,A,0,ILO estimates based on national sources,SI_COV_PENSN,729,None,Y_GE65,None,PT,2025-03-15T00:00:00,2021,10.55
+2021,A,0,ILO estimates based on national sources,SI_COV_POOR,729,None,None,None,PT,2025-03-15T00:00:00,2021,13.05
+2009,A,0,"ASPIRE: The Atlas of Social Protection - Indicators of Resilience and Equity, The World Bank. Data are based on national representative household surveys. (datatopics.worldbank.org/aspire/)",SI_COV_SOCAST,729,None,None,None,PT,2025-04-29T00:00:00,2009,7.44815552491968
+2009,A,0,"ASPIRE: The Atlas of Social Protection - Indicators of Resilience and Equity, The World Bank. Data are based on national representative household surveys. (datatopics.worldbank.org/aspire/)",SI_COV_SOCAST,729,None,None,Q1,PT,2025-04-29T00:00:00,2009,13.1009506883009
+2019,A,0,ILO estimates based on national sources,SI_COV_UEMP,729,None,Y_GE15,None,PT,2025-03-15T00:00:00,2022,0.0
+2020,A,0,ILO estimates based on national sources,SI_COV_UEMP,729,None,Y_GE15,None,PT,2025-03-15T00:00:00,2022,0.0
+2021,A,0,ILO estimates based on national sources,SI_COV_UEMP,729,None,Y_GE15,None,PT,2025-03-15T00:00:00,2022,0.0
+2022,A,0,ILO estimates based on national sources,SI_COV_UEMP,729,None,Y_GE15,None,PT,2025-03-15T00:00:00,2022,0.0
+2019,A,0,ILO estimates based on national sources,SI_COV_UEMP,729,F,Y_GE15,None,PT,2025-03-15T00:00:00,2022,0.0
+2020,A,0,ILO estimates based on national sources,SI_COV_UEMP,729,F,Y_GE15,None,PT,2025-03-15T00:00:00,2022,0.0
+2021,A,0,ILO estimates based on national sources,SI_COV_UEMP,729,F,Y_GE15,None,PT,2025-03-15T00:00:00,2022,0.0
+2022,A,0,ILO estimates based on national sources,SI_COV_UEMP,729,F,Y_GE15,None,PT,2025-03-15T00:00:00,2022,0.0
+2019,A,0,ILO estimates based on national sources,SI_COV_UEMP,729,M,Y_GE15,None,PT,2025-03-15T00:00:00,2022,0.0
+2020,A,0,ILO estimates based on national sources,SI_COV_UEMP,729,M,Y_GE15,None,PT,2025-03-15T00:00:00,2022,0.0
+2021,A,0,ILO estimates based on national sources,SI_COV_UEMP,729,M,Y_GE15,None,PT,2025-03-15T00:00:00,2022,0.0
+2022,A,0,ILO estimates based on national sources,SI_COV_UEMP,729,M,Y_GE15,None,PT,2025-03-15T00:00:00,2022,0.0
+2019,A,0,ILO estimates based on national sources,SI_COV_VULN,729,None,None,None,PT,2025-03-15T00:00:00,2021,7.51
+2021,A,0,ILO estimates based on national sources,SI_COV_VULN,729,None,None,None,PT,2025-03-15T00:00:00,2021,8.62
+2019,A,0,ILO estimates based on national sources,SI_COV_WKINJRY,729,None,Y_GE15,None,PT,2025-03-15T00:00:00,2021,2.96
+2021,A,0,ILO estimates based on national sources,SI_COV_WKINJRY,729,None,Y_GE15,None,PT,2025-03-15T00:00:00,2021,5.35
+2021,A,0,ILO estimates based on national sources,SI_COV_WKINJRY,729,F,Y_GE15,None,PT,2025-03-15T00:00:00,2021,10.1
+2021,A,0,ILO estimates based on national sources,SI_COV_WKINJRY,729,M,Y_GE15,None,PT,2025-03-15T00:00:00,2021,3.29
